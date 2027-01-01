@@ -1,1 +1,2 @@
 kilit=kapali
+rapor=https://script.google.com/macros/s/AKfycbwPPzLhEDu8BNevPa85IbfpDigEj718zJsJMJoOe0KQhFuTOEp6gqcCzDvRqqqvC8ZA/exec
