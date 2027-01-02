@@ -1,5 +1,9 @@
 # Değişiklik günlüğü
 
+## 1.4.1 (02.01.2027)
+- Telefonda dikey ekranda üst çubuk düzeltildi: durum yazısı üstte, düğmeler altında yan yana. Grafik ekranının düğmeleri de dar ekrana sığıyor.
+- Ekran rengiyle uyarı: bir sınır aşılınca ya da vites devrine gelince bütün ekran kırmızı veya yeşil olabiliyor. Her uyarı için ayrı seçiliyor, başlangıçta kapalı.
+
 ## 1.4 (02.01.2027)
 - Ekran düzeni: iki sayfa, kutu ekleme, taşıma, boyutlandırma, ekran kilidi, ayrı yatay ve dikey düzen.
 - Yeni göstergeler: ibreli, dolan çubuk, uyarı kutusu, grafik. En yüksek ve en düşük değerler gösteriliyor.
